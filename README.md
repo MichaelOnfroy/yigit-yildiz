@@ -2,13 +2,14 @@
 
 İstanbul Nişantaşı Üniversitesi · Bilgisayar Programcılığı
 
-Bağımsız sayfalardan oluşan, HTML5, CSS3 ve JavaScript ile oluşturulmuş kişisel portfolyo.
+HTML5, CSS3 ve JavaScript ile oluşturulmuş, dört bağımsız sayfadan oluşan kişisel portfolyo.
 
 - `index.html`: kişisel tanıtım ve çalışma alanları
-- `hakkimda.html`: eğitim ve özgeçmiş
-- `projeler.html`: YILDIZ LAB proje referansı
-- `iletisim.html`: e-posta formu ve üniversite kampüsü haritası
-- `style.css`: ortak sayfa tasarımı ve duyarlı düzen
-- `script.js`: mobil menü, hafif giriş animasyonu ve e-posta taslağı
+- `hakkimda/`: eğitim, mesleki yaklaşım ve çalışma alanlarının ayrıntıları
+- `calismalarim/`: YILDIZ LAB proje referansı
+- `iletisim/`: e-posta formu ve NeoTech Kampüsü haritası
+- `style.css`: ortak, mobil uyumlu tasarım
+- `script.js`: mobil menü, görünürlük animasyonu ve e-posta taslağı
+- `assets/`: monogram, ikon, özgeçmiş ve görsel varlıklar
 
-Form bir e-posta taslağı açar; site üzerinde veri saklanmaz. YILDIZ LAB daha önce geliştirilmiş bağımsız bir projedir.
+Önceki `.html` sayfa adresleri yeni dizinlere yönlendirilir. Form bir e-posta taslağı açar; site üzerinde veri saklanmaz. YILDIZ LAB, daha önce geliştirilmiş bağımsız bir projedir.

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr" id="sayfa-basi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Yiğit YILDIZ okul e-postası, iletişim formu ve üniversite konumu.">
+  <title>İletişim | Yiğit YILDIZ</title>
+  <link rel="stylesheet" href="../style.css?v=2">
+  <link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+  <script src="../script.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip" href="#ana-icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="wrapper nav-shell">
+      <a class="brand" href="../"><span class="brand-mark"><img src="../assets/monogram-dark.svg" alt="" width="26" height="19"></span>Yiğit YILDIZ</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu"><svg class="icon " viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h22M5 16h22M5 25h22"/></svg></button>
+      <nav class="nav" id="ana-menu" aria-label="Ana menü"><a href="../">Ana Sayfa</a><a href="../hakkimda/">Hakkımda</a><a href="../calismalarim/">Çalışmalarım</a><a href="../iletisim/" aria-current="page">İletişim</a></nav>
+    </div>
+  </header>
+  <main id="ana-icerik" class="wrapper">
+
+    <section class="page-intro">
+      <p class="kicker">İletişim</p>
+      <h1>İletişime geçin</h1>
+      <p>Portfolyom, çalışma alanlarım ve projelerim hakkında okul e-posta adresim üzerinden ulaşabilirsiniz.</p>
+    </section>
+    <section class="subsection contact-grid" aria-label="İletişim formu ve konum">
+      <article class="panel" id="mesaj">
+        <h2>Mesaj oluştur</h2>
+        <p>İletişim konunuzu seçerek e-posta taslağı oluşturabilirsiniz.</p>
+        <form id="contact-form" action="mailto:20251011539@std.nisantasi.edu.tr" method="post" enctype="text/plain">
+          <div class="form-grid">
+            <div class="field"><label for="name">Ad Soyad</label><input type="text" id="name" name="Ad Soyad" autocomplete="name" minlength="2" maxlength="80" required></div>
+            <div class="field"><label for="email">E-posta</label><input type="email" id="email" name="E-posta" autocomplete="email" maxlength="160" required></div>
+            <div class="field full"><label for="subject">İletişim konusu</label>
+              <select id="subject" name="Konu" required>
+                <option value="">Bir konu seçin</option>
+                <option value="Portfolyo ve özgeçmiş">Portfolyo ve özgeçmiş</option>
+                <option value="E-ticaret ve dijital katalog">E-ticaret ve dijital katalog</option>
+                <option value="Perakende ticaret ve mağazacılık">Perakende ticaret ve mağazacılık</option>
+                <option value="Sosyal medya yönetimi">Sosyal medya yönetimi</option>
+                <option value="Dijital reklamcılık ve pazarlama">Dijital reklamcılık ve pazarlama</option>
+                <option value="Görsel tasarım ve kreatif çalışmalar">Görsel tasarım ve kreatif çalışmalar</option>
+                <option value="YILDIZ LAB proje referansı">YILDIZ LAB proje referansı</option>
+                <option value="İş birliği ve proje görüşmesi">İş birliği ve proje görüşmesi</option>
+                <option value="Diğer">Diğer</option>
+              </select>
+            </div>
+            <div class="field full"><label for="message">Mesajınız</label><textarea id="message" name="Mesaj" minlength="10" maxlength="1500" required></textarea></div>
+          </div>
+          <div class="actions"><button class="button primary" type="submit"><svg class="icon " viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="m4 9 12 9 12-9"/></svg>E-posta taslağını aç</button><button class="button secondary" type="reset">Temizle</button></div>
+          <p class="form-note">Form verileri sitede saklanmaz. Gönderim e-posta uygulamanızda tamamlanır.</p>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+      <div class="stack">
+        <article class="panel">
+          <h2>Okul e-postası</h2>
+          <a class="contact-email" href="mailto:20251011539@std.nisantasi.edu.tr"><svg class="icon " viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="18" rx="3"/><path d="m4 9 12 9 12-9"/></svg> 20251011539@std.nisantasi.edu.tr</a>
+        </article>
+        <article class="panel" id="konum">
+          <h2>Üniversite konumu</h2>
+          <p>İstanbul Nişantaşı Üniversitesi · NeoTech Kampüsü</p>
+          <p class="contact-location"><svg class="icon " viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 13c0 6-10 14-10 14S6 19 6 13a10 10 0 1 1 20 0Z"/><circle cx="16" cy="13" r="3"/></svg>Maslak, Sarıyer / İstanbul</p>
+          <div class="map"><iframe title="İstanbul Nişantaşı Üniversitesi NeoTech Kampüsü haritası" src="https://www.google.com/maps?q=%C4%B0stanbul%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C3%9Cniversitesi%20NeoTech%20Kamp%C3%BCs%C3%BC%2C%20Maslak%2C%20Ta%C5%9Fyoncas%C4%B1%20Sokak%20No%3A%201V%20ve%201Y%2C%20Sar%C4%B1yer%2C%20%C4%B0stanbul&amp;output=embed" width="480" height="290" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <a class="caption-link" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0stanbul%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C3%9Cniversitesi%20NeoTech%20Kamp%C3%BCs%C3%BC%2C%20Maslak%2C%20Ta%C5%9Fyoncas%C4%B1%20Sokak%20No%3A%201V%20ve%201Y%2C%20Sar%C4%B1yer%2C%20%C4%B0stanbul" target="_blank" rel="noopener noreferrer">Haritada aç</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="wrapper">
+    <div class="footer-heading">
+      <a class="brand" href="../"><span class="brand-mark"><img src="../assets/monogram-dark.svg" alt="" width="26" height="19"></span>Yiğit YILDIZ</a>
+      <p>Ticaret, pazarlama ve tasarım · Kişisel portfolyo</p>
+    </div>
+    <nav class="footer-nav" aria-label="Alt menü">
+      <section><h2>Portfolyo</h2><ul><li><a href="../">Ana Sayfa</a></li><li><a href="../hakkimda/">Hakkımda</a></li><li><a href="../calismalarim/">Çalışmalarım</a></li><li><a href="../iletisim/">İletişim</a></li></ul></section>
+      <section><h2>Çalışma alanları</h2><ul><li><a href="../hakkimda/#e-ticaret">E-Ticaret</a></li><li><a href="../hakkimda/#perakende">Perakende Ticaret ve Mağazacılık</a></li><li><a href="../hakkimda/#sosyal-medya">Sosyal Medya Uzmanlığı</a></li><li><a href="../hakkimda/#dijital-reklam">Dijital Reklamcılık</a></li><li><a href="../hakkimda/#gorsel-tasarim">Görsel Tasarım</a></li></ul></section>
+      <section><h2>Eğitim ve belgeler</h2><ul><li><a href="../hakkimda/#egitim">Bilgisayar Programcılığı</a></li><li><a href="https://www.nisantasi.edu.tr/" target="_blank" rel="noopener noreferrer">İstanbul Nişantaşı Üniversitesi</a></li><li><a href="../assets/Yigit_Yildiz_CV.pdf">Özgeçmiş (PDF)</a></li></ul></section>
+      <section><h2>İletişim ve proje</h2><ul><li><a href="../iletisim/#mesaj">Mesaj oluştur</a></li><li><a href="../iletisim/#konum">Üniversite konumu</a></li><li><a href="https://yildiz-lab.com/" target="_blank" rel="noopener noreferrer">YILDIZ LAB</a></li><li><a class="footer-email" href="mailto:20251011539@std.nisantasi.edu.tr">20251011539@std.nisantasi.edu.tr</a></li></ul></section>
+    </nav>
+    <div class="footer-bottom"><p>© 2026 Yiğit YILDIZ.</p><p>İstanbul Nişantaşı Üniversitesi · Web Tasarımı</p><a href="#sayfa-basi">Yukarı dön</a></div>
+  </div>
+</footer>
+</body>
+</html>
