@@ -2,6 +2,14 @@
 
 İstanbul Nişantaşı Üniversitesi · Bilgisayar Programcılığı
 
+Canlı site: https://michaelonfroy.github.io/yigit-yildiz/
+
+Ana sayfa ve alt sayfa adresleri:
+- https://michaelonfroy.github.io/yigit-yildiz/
+- https://michaelonfroy.github.io/yigit-yildiz/hakkimda/
+- https://michaelonfroy.github.io/yigit-yildiz/calismalarim/
+- https://michaelonfroy.github.io/yigit-yildiz/iletisim/
+
 HTML5, CSS3 ve JavaScript ile oluşturulmuş, dört bağımsız sayfadan oluşan kişisel portfolyo.
 
 - `index.html`: kişisel tanıtım ve çalışma alanları
