@@ -238,3 +238,24 @@ form { margin-top: 18px; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 4px; }
   .footer-bottom p, .footer-bottom a { font-size: .8rem; }
 }
+
+
+/* Compact academic context on the about page. */
+.about-grid { align-items: start; }
+.about-grid > .stack { align-content: start; min-width: 0; }
+.about-grid .approach p { line-height: 1.65; }
+.about-grid .approach p + p { margin-top: 11px; }
+.activity-platforms { font-size: .92rem; }
+.activity-platforms strong { color: var(--ink); }
+.academic-note { padding: 23px clamp(22px,4vw,35px); }
+.academic-note h2 { font-size: 1.15rem; margin-bottom: 14px; }
+.academic-info { display: grid; grid-template-columns: .85fr 1.15fr; gap: 16px; }
+.academic-info > div { display: grid; align-content: start; gap: 3px; min-width: 0; }
+.academic-info > div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+.academic-info strong { font-size: .91rem; }
+.academic-info span, .academic-info a { font-size: .8rem; color: var(--muted); overflow-wrap: anywhere; }
+.academic-info a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 520px) {
+  .academic-info { grid-template-columns: 1fr; gap: 12px; }
+  .academic-info > div + div { border-left: 0; border-top: 1px solid var(--line); padding: 12px 0 0; }
+}
