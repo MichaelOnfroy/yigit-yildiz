@@ -4,82 +4,78 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="description" content="Æsthetic Yiğit YILDIZ kişisel fotoğraf arşivi: konum, Google Haritalar ve HTML iletişim formu.">
-  <meta name="author" content="Yiğit YILDIZ">
-  <title>İletişim | Æsthetic — Yiğit YILDIZ</title>
+  <meta name="description" content="Yiğit YILDIZ iletişim formu ve üniversite konumu.">
+  <title>İletişim | Yiğit YILDIZ</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <p><small>YİĞİT YILDIZ / KİŞİSEL FOTOĞRAF ARŞİVİ</small></p>
-    <h1>Æsthetic<span aria-hidden="true">.</span></h1>
-    <p><em>Görüntünün ardında kalan ayrıntılar.</em></p>
-    <nav aria-label="Ana menü">
-    <p><a href="index.html">Ana Sayfa</a> &nbsp; / &nbsp; <a href="projeler.html">Fotoğraf Arşivi</a> &nbsp; / &nbsp; <a href="iletisim.html">İletişim</a></p>
-  </nav>
-    <hr>
-    <p><small>İLETİŞİM / KONUM / YORUMLAR</small></p>
+  <a class="skip" href="#ana-icerik">İçeriğe geç</a>
+  <header class="site-header">
+    <div class="wrapper nav-shell">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">YY</span> Yiğit YILDIZ</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav class="nav" id="ana-menu" aria-label="Ana menü"><a href="index.html">Ana Sayfa</a><a href="hakkimda.html">Hakkımda</a><a href="projeler.html">Çalışmalarım</a><a href="iletisim.html" aria-current="page">İletişim</a></nav>
+    </div>
   </header>
-  <main id="ana-icerik">
-    <section aria-labelledby="konum-baslik">
-      <h2 id="konum-baslik">İstanbul / Bebek</h2>
-      <p>Projenin konum referansı <strong>Bebek Mahallesi, Beşiktaş / İstanbul</strong> olarak belirlenmiştir. Aşağıdaki harita bu bölgeyi gösterir.</p>
-      <figure>
-        <iframe title="Bebek Mahallesi, Beşiktaş, İstanbul konum haritası" src="https://www.google.com/maps?q=Bebek%20Mahallesi%2C%20Be%C5%9Fikta%C5%9F%2C%20%C4%B0stanbul&amp;output=embed" width="100%" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        <figcaption><small>Konum: Bebek Mahallesi — Beşiktaş, İstanbul.</small></figcaption>
-      </figure>
-      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Bebek+Mahallesi+Besiktas+Istanbul" target="_blank" rel="noopener noreferrer">Bebek konumunu Google Haritalar'da aç</a></p>
+  <main id="ana-icerik" class="wrapper">
+
+    <section class="page-intro">
+      <p class="kicker">İletişim</p>
+      <h1>İletişime geçin.</h1>
+      <p>Çalışmalarım veya portfolyom hakkında bana okul e-posta adresim üzerinden ulaşabilirsiniz.</p>
     </section>
-    <hr>
-    <section aria-labelledby="form-baslik">
-      <h2 id="form-baslik">İletişim & iş birliği notu</h2>
-      <p>Fotoğraflar, arşiv yaklaşımı veya yeni bir görsel fikir üzerine bir mesaj oluşturmak için aşağıdaki alanları kullanabilirsin.</p>
-      <p><small>Bu alan yalnızca HTML ile oluşturulmuştur; bilgiler saklanmaz ve bir e-posta adresine iletilmez.</small></p>
-      <article aria-labelledby="iletisim-formu-baslik">
-        <h3 id="iletisim-formu-baslik">Mesaj alanı</h3>
-      <form action="" method="post">
-        <fieldset>
-          <legend>Kişisel bilgiler</legend>
-          <p><label for="ad-soyad">Ad Soyad *</label></p>
-          <p><input id="ad-soyad" name="ad_soyad" type="text" placeholder="Adınız ve soyadınız" autocomplete="name" required minlength="2" size="35"></p>
-          <p><label for="eposta">E-posta *</label></p>
-          <p><input id="eposta" name="eposta" type="email" placeholder="ornek@eposta.com" autocomplete="email" required size="35"></p>
-        </fieldset>
-        <fieldset>
-          <legend>Mesajın konusu</legend>
-          <p><label for="konu">İlgilendiğiniz başlık *</label></p>
-          <p><select id="konu" name="konu" required>
-            <option value="">Lütfen bir konu seçin</option>
-            <option value="fotoğraf">Fotoğraf arşivi</option>
-            <option value="mimari">Mimari & mekan</option>
-            <option value="otomobil">Otomobil fotoğrafçılığı</option>
-            <option value="diger">Diğer</option>
-          </select></p>
-          <p>Geri dönüş tercihi:</p>
-          <p><label><input type="radio" name="geri_donus" value="eposta" checked> E-posta</label> &nbsp; <label><input type="radio" name="geri_donus" value="tercih_yok"> Tercih belirtmiyorum</label></p>
-          <p><label for="mesaj">Mesajınız *</label></p>
-          <p><textarea id="mesaj" name="mesaj" rows="6" cols="42" placeholder="Düşüncenizi burada paylaşabilirsiniz..." required minlength="10"></textarea></p>
-          <p><label><input type="checkbox" name="onay" value="evet" required> Bilgilerimin bu örnek form alanında kullanıldığını ve sunucuya kaydedilmeyeceğini okudum. *</label></p>
-          <p><button type="submit">Mesajı gönder</button> &nbsp; <button type="reset">Formu temizle</button></p>
-        </fieldset>
-      </form>
+    <section class="subsection contact-grid" aria-label="İletişim formu ve konum">
+      <article class="panel">
+        <h2>Mesaj oluştur</h2>
+        <p>İletişim formunu doldurup e-posta uygulamanızda açılan taslağı gönderebilirsiniz.</p>
+        <form id="contact-form" action="mailto:20251011539@std.nisantasi.edu.tr" method="post" enctype="text/plain">
+          <div class="form-grid">
+            <div class="field"><label for="name">Ad Soyad</label><input type="text" id="name" name="Ad Soyad" autocomplete="name" minlength="2" maxlength="80" required></div>
+            <div class="field"><label for="email">E-posta</label><input type="email" id="email" name="E-posta" autocomplete="email" maxlength="160" required></div>
+            <div class="field full"><label for="subject">Konu</label>
+              <select id="subject" name="Konu" required>
+                <option value="">Konu seçin</option>
+                <option value="Portfolyo hakkında">Portfolyo hakkında</option>
+                <option value="YILDIZ LAB">YILDIZ LAB</option>
+                <option value="Dijital pazarlama ve tasarım">Dijital pazarlama ve tasarım</option>
+                <option value="Diğer">Diğer</option>
+              </select>
+            </div>
+            <div class="field full"><label for="message">Mesajınız</label><textarea id="message" name="Mesaj" minlength="10" maxlength="1500" required></textarea></div>
+          </div>
+          <div class="actions">
+            <button class="button primary" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>E-posta taslağını aç</button>
+            <button class="button secondary" type="reset">Temizle</button>
+          </div>
+          <p class="form-note">Form verileri sitede saklanmaz. Gönderim e-posta uygulamanızda tamamlanır.</p>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
       </article>
+      <div class="stack">
+        <article class="panel">
+          <h2>Okul e-postası</h2>
+          <a class="contact-email" href="mailto:20251011539@std.nisantasi.edu.tr"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> 20251011539@std.nisantasi.edu.tr</a>
+        </article>
+        <article class="panel">
+          <h2>Üniversite konumu</h2>
+          <p>İstanbul Nişantaşı Üniversitesi · NeoTech Kampüsü</p>
+          <p class="contact-location"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.4"/></svg>Maslak, Sarıyer / İstanbul</p>
+          <div class="map">
+            <iframe title="İstanbul Nişantaşı Üniversitesi NeoTech Kampüsü haritası" src="https://www.google.com/maps?q=%C4%B0stanbul%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C3%9Cniversitesi%20NeoTech%20Kamp%C3%BCs%C3%BC%2C%20Maslak%2C%20Ta%C5%9Fyoncas%C4%B1%20Sokak%20No%3A%201V%20ve%201Y%2C%20Sar%C4%B1yer%2C%20%C4%B0stanbul&amp;output=embed" width="480" height="290" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+          <a class="caption-link" href="https://www.google.com/maps/search/?api=1&amp;query=%C4%B0stanbul%20Ni%C5%9Fanta%C5%9F%C4%B1%20%C3%9Cniversitesi%20NeoTech%20Kamp%C3%BCs%C3%BC%2C%20Maslak%2C%20Ta%C5%9Fyoncas%C4%B1%20Sokak%20No%3A%201V%20ve%201Y%2C%20Sar%C4%B1yer%2C%20%C4%B0stanbul" target="_blank" rel="noopener noreferrer">Haritada aç</a>
+        </article>
+      </div>
     </section>
-    <aside aria-labelledby="kimlik-baslik">
-      <hr>
-      <h2 id="kimlik-baslik">Arşiv bilgisi</h2>
-      <dl>
-        <dt>İmza</dt><dd>Æsthetic — Yiğit YILDIZ</dd>
-        <dt>Konum</dt><dd>Bebek Mahallesi, Beşiktaş / İstanbul</dd>
-        <dt>İlgi alanları</dt><dd>Fotoğrafçılık, mimari, otomobiller ve görsel detaylar</dd>
-      </dl>
-      <p><a href="projeler.html">Fotoğraf seçkisini incele</a></p>
-    </aside>
+
   </main>
-  <footer>
-    <hr>
-    <p><strong>Æsthetic</strong> — Kişisel görsel arşiv.</p>
-    <p><small>© 2026 Yiğit YILDIZ. Fotoğrafların tüm hakları saklıdır. • Bebek Mahallesi, Beşiktaş / İstanbul</small></p>
-    <p><small>İstanbul Nişantaşı Üniversitesi • Bilgisayar Programcılığı • Web Tasarımı ve Programlama</small></p>
+  <footer class="site-footer">
+    <div class="wrapper footer-inner">
+      <div><strong>Yiğit YILDIZ</strong><p>İstanbul Nişantaşı Üniversitesi · Bilgisayar Programcılığı</p></div>
+      <a href="iletisim.html">İletişim</a>
+    </div>
   </footer>
 </body>
 </html>
